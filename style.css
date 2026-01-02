@@ -1,0 +1,186 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background:
+    radial-gradient(1200px 600px at 20% 30%, rgba(56,189,248,0.12), transparent 60%),
+    radial-gradient(900px 500px at 80% 60%, rgba(34,197,94,0.12), transparent 60%),
+    linear-gradient(135deg, #020617, #020617);
+  color: #e5e7eb;
+}
+
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 40px;
+  padding: 0 80px;
+}
+
+.left h1 {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  opacity: 0.8;
+  max-width: 420px;
+}
+
+.right {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.container {
+  width: 460px;
+  padding: 36px;
+  border-radius: 20px;
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.55);
+  box-shadow:
+    0 30px 60px rgba(0,0,0,0.6),
+    0 0 80px rgba(34,197,94,0.08);
+}
+
+.output {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #f8fafc;
+  color: #020617;
+}
+
+.output button {
+  width: 52px;
+  border-radius: 10px;
+  border: none;
+  background: #22c55e;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.strength-bar {
+  width: 100%;
+  height: 10px;
+  background: #020617;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+#strengthFill {
+  height: 100%;
+  width: 0%;
+  border-radius: 8px;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+#strength {
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.options label {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+input[type="checkbox"] {
+  accent-color: #22c55e;
+  transform: scale(1.1);
+}
+
+.generate {
+  margin-top: 20px;
+  width: 100%;
+  padding: 16px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#glados-text {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+#glados-text::after {
+  content: "▌";
+  margin-left: 6px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+.container {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.container:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 40px 80px rgba(0,0,0,0.65);
+}
+
+input[type="text"]:hover,
+input[type="number"]:hover {
+  box-shadow: 0 0 0 2px rgba(34,197,94,0.35);
+}
+
+.options label:hover {
+  color: #22c55e;
+}
+
+.output button,
+.generate {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.output button:hover,
+.generate:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+  box-shadow: 0 12px 24px rgba(34,197,94,0.45);
+}
+
+.output button:active,
+.generate:active {
+  transform: scale(0.97);
+}
+
+
+
+
+
